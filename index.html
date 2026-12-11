@@ -279,6 +279,7 @@ window.API_URL = 'https://script.google.com/macros/s/AKfycbw1eMUxjzMQBJnSSMj2eXu
   if (B.state === 'invalid')  return message('!', 'Link not available', esc(B.message || 'This link is not valid.'), true);
 
   // ---------- build form
+  $('#app').innerHTML = '';
   $('#app').appendChild(document.importNode($('#formTpl').content, true));
   var F = $('#f');
   $('#refText').textContent = B.ref;
